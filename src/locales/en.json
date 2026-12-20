@@ -42,7 +42,7 @@
       { "q": "Is the massage for men only?", "a": "Yes, all treatments on this site are for men only." },
       { "q": "Where do treatments take place?", "a": "At two locations in Jerusalem - Ben Baba 1 and Chaim Brody 15 - as well as home visits depending on the service area and availability." },
       { "q": "Is there a home visit option?", "a": "Yes, home visits in Jerusalem can be arranged, depending on the service area and availability." },
-      { "q": "How much does a treatment cost?", "a": "Prices range between 200-300 NIS depending on the treatment and duration. See the full price list on the pricing page." },
+      { "q": "How much does a treatment cost?", "a": "Prices range between 200-325 NIS depending on the treatment and duration. See the full price list on the pricing page." },
       { "q": "How long does a treatment take?", "a": "Depends on the treatment - 30 minutes for face & neck, 45-60 minutes for Swedish or medical, and 50 minutes for hot stone or cupping." },
       { "q": "What's the difference between medical and Swedish massage?", "a": "Medical massage focuses on a specific issue like pain or chronic tension, while Swedish massage focuses more on overall relaxation." },
       { "q": "How do I book an appointment?", "a": "The easiest way is to message on WhatsApp, or book directly through the booking system on the site." },
@@ -135,11 +135,15 @@
     "voucherLabel": "To purchase a gift voucher, contact me",
     "voucherWhatsapp": "Hi, I'd like to buy a gift voucher",
     "items": [
-      { "name": "Swedish Massage", "variants": [{ "duration": "45 min", "price": "₪250" }, { "duration": "60 min", "price": "₪300" }] },
-      { "name": "Medical Massage", "variants": [{ "duration": "45 min", "price": "₪250" }, { "duration": "60 min", "price": "₪300" }] },
-      { "name": "Cupping Therapy", "variants": [{ "duration": "50 min", "price": "₪300" }] },
-      { "name": "Hot Stone Massage", "variants": [{ "duration": "50 min", "price": "₪300" }] },
-      { "name": "Face & Neck Massage", "variants": [{ "duration": "30 min", "price": "₪200" }] }
+      { "name": "Swedish Massage", "variants": [{ "duration": "45 min", "price": "₪275" }, { "duration": "60 min", "price": "₪325" }] },
+      { "name": "Medical Massage", "variants": [{ "duration": "45 min", "price": "₪275" }, { "duration": "60 min", "price": "₪325" }] },
+      { "name": "Cupping Therapy", "variants": [{ "duration": "50 min", "price": "₪325" }] },
+      { "name": "Hot Stone Massage", "variants": [{ "duration": "50 min", "price": "₪325" }] },
+      { "name": "Face & Neck Massage", "variants": [{ "duration": "30 min", "price": "₪200" }] },
+      { "name": "Package – 5 treatments", "variants": [{ "duration": "45 min", "price": "₪1,295" }] },
+      { "name": "Package – 10 treatments", "variants": [{ "duration": "45 min", "price": "₪2,475" }] },
+      { "name": "Package – 5 treatments", "variants": [{ "duration": "60 min", "price": "₪1,570" }] },
+      { "name": "Package – 10 treatments", "variants": [{ "duration": "60 min", "price": "₪2,970" }] }
     ]
   },
   "contact": {
