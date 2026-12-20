@@ -129,6 +129,7 @@
     "title": "Treatment Pricing",
     "subtitle": "Personalized treatment, results you feel",
     "note": "Treatments for men only",
+    "regularPriceLabel": "Regular price for individual treatments",
     "packagesTitle": "Value Packages",
     "packagesDesc": "Details on packages and promotions – I'd love to update you!",
     "contactCta": "Contact Me",
@@ -140,10 +141,10 @@
       { "name": "Cupping Therapy", "variants": [{ "duration": "50 min", "price": "₪325" }] },
       { "name": "Hot Stone Massage", "variants": [{ "duration": "50 min", "price": "₪325" }] },
       { "name": "Face & Neck Massage", "variants": [{ "duration": "30 min", "price": "₪200" }] },
-      { "name": "Package – 5 treatments", "variants": [{ "duration": "45 min", "price": "₪1,295" }] },
-      { "name": "Package – 10 treatments", "variants": [{ "duration": "45 min", "price": "₪2,475" }] },
-      { "name": "Package – 5 treatments", "variants": [{ "duration": "60 min", "price": "₪1,570" }] },
-      { "name": "Package – 10 treatments", "variants": [{ "duration": "60 min", "price": "₪2,970" }] }
+      { "name": "Package – 5 treatments", "variants": [{ "duration": "45 min", "price": "₪1,295", "regularPrice": "₪1,375" }] },
+      { "name": "Package – 10 treatments", "variants": [{ "duration": "45 min", "price": "₪2,475", "regularPrice": "₪2,750" }] },
+      { "name": "Package – 5 treatments", "variants": [{ "duration": "60 min", "price": "₪1,570", "regularPrice": "₪1,625" }] },
+      { "name": "Package – 10 treatments", "variants": [{ "duration": "60 min", "price": "₪2,970", "regularPrice": "₪3,250" }] }
     ]
   },
   "contact": {

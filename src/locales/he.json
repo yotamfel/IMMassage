@@ -129,6 +129,7 @@
     "title": "מחירון טיפולים",
     "subtitle": "טיפול מותאם אישית, תוצאות שמרגישים",
     "note": "הטיפול לגברים בלבד",
+    "regularPriceLabel": "מחיר מלא בטיפולים בודדים",
     "packagesTitle": "חבילות משתלמות",
     "packagesDesc": "פרטים על חבילות ומבצעים – אשמח לעדכן אותך!",
     "contactCta": "צור קשר",
@@ -140,10 +141,10 @@
       { "name": "כוסות רוח", "variants": [{ "duration": "50 דקות", "price": "325 ₪" }] },
       { "name": "אבנים חמות", "variants": [{ "duration": "50 דקות", "price": "325 ₪" }] },
       { "name": "עיסוי פנים וצוואר", "variants": [{ "duration": "30 דקות", "price": "200 ₪" }] },
-      { "name": "כרטיסייה – 5 טיפולים", "variants": [{ "duration": "45 דקות", "price": "1,295 ₪" }] },
-      { "name": "כרטיסייה – 10 טיפולים", "variants": [{ "duration": "45 דקות", "price": "2,475 ₪" }] },
-      { "name": "כרטיסייה – 5 טיפולים", "variants": [{ "duration": "60 דקות", "price": "1,570 ₪" }] },
-      { "name": "כרטיסייה – 10 טיפולים", "variants": [{ "duration": "60 דקות", "price": "2,970 ₪" }] }
+      { "name": "כרטיסייה – 5 טיפולים", "variants": [{ "duration": "45 דקות", "price": "1,295 ₪", "regularPrice": "1,375 ₪" }] },
+      { "name": "כרטיסייה – 10 טיפולים", "variants": [{ "duration": "45 דקות", "price": "2,475 ₪", "regularPrice": "2,750 ₪" }] },
+      { "name": "כרטיסייה – 5 טיפולים", "variants": [{ "duration": "60 דקות", "price": "1,570 ₪", "regularPrice": "1,625 ₪" }] },
+      { "name": "כרטיסייה – 10 טיפולים", "variants": [{ "duration": "60 דקות", "price": "2,970 ₪", "regularPrice": "3,250 ₪" }] }
     ]
   },
   "contact": {

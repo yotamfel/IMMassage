@@ -114,9 +114,18 @@ export default function Pricing() {
                 <span className="text-primary-dark font-semibold text-xs bg-cream-dark rounded-full px-2 py-1.5 sm:px-3">
                   {item.variants.map(v => v.duration).join(' / ')}
                 </span>
-                <span className="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-full text-center shadow-sm whitespace-nowrap">
-                  {item.variants.map(v => v.price).join(' / ')}
-                </span>
+                <div className="flex flex-col sm:flex-row items-center gap-1 sm:gap-2">
+                  {item.variants.map((v, index) => (
+                    'regularPrice' in v && v.regularPrice ? (
+                      <s key={index} className="text-primary-dark/70 text-xs font-medium whitespace-nowrap" title={t.pricing.regularPriceLabel}>
+                        <span className="sr-only">{t.pricing.regularPriceLabel}: </span>{v.regularPrice}
+                      </s>
+                    ) : null
+                  ))}
+                  <span className="bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-full text-center shadow-sm whitespace-nowrap">
+                    {item.variants.map(v => v.price).join(' / ')}
+                  </span>
+                </div>
               </div>
             </div>
           ))}
