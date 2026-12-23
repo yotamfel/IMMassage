@@ -1,4 +1,5 @@
 import type { ArticleBlock } from './articles';
+import { treatmentFaqs, sharedTreatmentFaqEn } from './treatmentFaqs';
 
 export interface FaqItem {
   q: string;
@@ -16,6 +17,7 @@ export interface ServicePage {
   intro: ArticleBlock[];
   body: ArticleBlock[];
   faq: FaqItem[];
+  faqEn?: FaqItem[];
   /** Pillar page only: show a grid linking to every service page. */
   showServiceGrid?: boolean;
   /** Pillar page only: show a few real testimonial quotes. */
@@ -69,7 +71,7 @@ export const servicePages: ServicePage[] = [
       { type: 'h2', text: 'איך נראה טיפול אצל שחרור במגע' },
       {
         type: 'p',
-        text: 'הטיפול אינו נעשה בעירום - נשארים עם בגדים תחתונים, ומכוסים לאורך כל הטיפול מלבד האזור שבו עובדים באותו רגע. משתמשים בשמן שקדים או קרם עיסוי, ובמידת הצורך משולבים גם שמנים אתריים. אין חובה להתקלח לפני הטיפול אך זה מומלץ, וכדאי להימנע מארוחה כבדה סמוך אליו.',
+        text: 'במהלך הטיפול הגוף מכוסה, למעט האזור שבו עובדים באותו רגע, בתיאום ובהתאם לנוחות האישית. משתמשים בשמן שקדים או קרם עיסוי, ובמידת הצורך משולבים גם שמנים אתריים. אין חובה להתקלח לפני הטיפול אך זה מומלץ, וכדאי להימנע מארוחה כבדה סמוך אליו.',
       },
       { type: 'h2', text: 'מיקומים וטיפול עד הבית' },
       {
@@ -115,11 +117,11 @@ export const servicePages: ServicePage[] = [
       },
     ],
     faq: [
-      { q: 'מה ההבדל בין עיסוי רפואי לעיסוי שוודי?', a: 'עיסוי רפואי ממוקד בבעיה ספציפית - כאב, מתח כרוני או פציעה. עיסוי שוודי משולב מתמקד יותר בהרפיה כללית של כל הגוף. אפשר גם לשלב בין השניים בהתאם לצורך.' },
-      { q: 'כמה זמן נמשך עיסוי רפואי?', a: 'הטיפול ניתן ב-45 או 60 דקות, בהתאם לצורך ולהיקף האזורים שבהם רוצים להתמקד.' },
+      ...treatmentFaqs['medical-massage-jerusalem'].he,
       SHARED_FAQ_WHO,
       SHARED_FAQ_CANCEL,
     ],
+    faqEn: [...treatmentFaqs['medical-massage-jerusalem'].en, ...sharedTreatmentFaqEn],
   },
   {
     slug: 'swedish-massage-jerusalem',
@@ -148,11 +150,11 @@ export const servicePages: ServicePage[] = [
       },
     ],
     faq: [
-      { q: 'מתי כדאי לבחור עיסוי שוודי ולא עיסוי רפואי?', a: 'אם החיפוש הוא בעיקר אחר רוגע והרפיה כללית - עיסוי שוודי הוא בחירה טובה. אם יש כאב או בעיה ממוקדת שדורשת התייחסות - עיסוי רפואי בדרך כלל יתאים יותר.' },
-      { q: 'כמה זמן נמשך עיסוי שוודי?', a: 'הטיפול ניתן ב-45 או 60 דקות.' },
+      ...treatmentFaqs['swedish-massage-jerusalem'].he,
       SHARED_FAQ_WHO,
       SHARED_FAQ_CANCEL,
     ],
+    faqEn: [...treatmentFaqs['swedish-massage-jerusalem'].en, ...sharedTreatmentFaqEn],
   },
   {
     slug: 'hot-stone-massage-jerusalem',
@@ -181,11 +183,11 @@ export const servicePages: ServicePage[] = [
       },
     ],
     faq: [
-      { q: 'האם עיסוי אבנים חמות בטוח לעור?', a: 'האבנים מחוממות לטמפרטורה נעימה ומבוקרת. חשוב לעדכן מראש על רגישות בעור או לחום.' },
-      { q: 'כמה זמן נמשך הטיפול?', a: 'הטיפול ניתן ב-50 דקות.' },
+      ...treatmentFaqs['hot-stone-massage-jerusalem'].he,
       SHARED_FAQ_WHO,
       SHARED_FAQ_CANCEL,
     ],
+    faqEn: [...treatmentFaqs['hot-stone-massage-jerusalem'].en, ...sharedTreatmentFaqEn],
   },
   {
     slug: 'cupping-jerusalem',
@@ -214,11 +216,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     faq: [
-      { q: 'האם כוסות רוח כואבות?', a: 'התחושה משתנה מאדם לאדם, ואפשר להתאים את עוצמת הטיפול. חשוב לשתף את המטפל בתחושה במהלך העבודה.' },
-      { q: 'האם נשארים סימנים על העור?', a: 'כן, כוסות הרוח עלולות להשאיר סימנים זמניים על העור שנעלמים לאחר מספר ימים.' },
-      { q: 'כמה זמן נמשך הטיפול?', a: 'הטיפול ניתן ב-50 דקות.' },
+      ...treatmentFaqs['cupping-jerusalem'].he,
       SHARED_FAQ_WHO,
     ],
+    faqEn: [...treatmentFaqs['cupping-jerusalem'].en, sharedTreatmentFaqEn[0]],
   },
   {
     slug: 'face-neck-massage-jerusalem',
@@ -247,11 +248,11 @@ export const servicePages: ServicePage[] = [
       },
     ],
     faq: [
-      { q: 'האם אפשר לשלב עיסוי פנים וצוואר עם טיפול אחר?', a: 'כן, ניתן לשלב טיפולים בהתאם לצורך - כדאי לציין זאת מראש בעת קביעת התור.' },
-      { q: 'כמה זמן נמשך הטיפול?', a: 'הטיפול ניתן ב-30 דקות.' },
+      ...treatmentFaqs['face-neck-massage-jerusalem'].he,
       SHARED_FAQ_WHO,
       SHARED_FAQ_CANCEL,
     ],
+    faqEn: [...treatmentFaqs['face-neck-massage-jerusalem'].en, ...sharedTreatmentFaqEn],
   },
 
   // ---------------------------------------------------------------------

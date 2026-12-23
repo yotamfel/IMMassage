@@ -9,6 +9,7 @@ import Booking from '@/components/sections/Booking';
 import WhatsAppFAB from '@/components/WhatsAppFAB';
 import ChatBot from '@/components/ChatBot';
 import ContentBlocks from '@/components/ContentBlocks';
+import ServiceFaq from '@/components/ServiceFaq';
 import { servicePages, getServicePage } from '@/lib/servicePages';
 import he from '@/locales/he.json';
 
@@ -191,17 +192,7 @@ export default async function ServicePage({
           </div>
 
           {/* FAQ */}
-          <div className="mt-10">
-            <h2 className="text-xl md:text-2xl font-bold text-primary-dark mb-4">שאלות נפוצות</h2>
-            <div className="space-y-4">
-              {page.faq.map((item, i) => (
-                <div key={i} className="border-b border-primary/10 pb-4 last:border-0">
-                  <p className="font-semibold text-primary-dark mb-1">{item.q}</p>
-                  <p className="text-[#555] leading-relaxed">{item.a}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+          <ServiceFaq faq={page.faq} faqEn={page.faqEn} />
 
           {/* Testimonials (pillar only) */}
           {page.showTestimonials && (
