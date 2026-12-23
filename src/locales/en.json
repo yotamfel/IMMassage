@@ -13,7 +13,9 @@
   "hero": {
     "title": "Massage for Men in Jerusalem – Shichrur Bemaga",
     "subtitle": "Israel Matusov – Certified Therapist",
-    "description": "I offer professional massage for men in Jerusalem, tailored to your needs - medical, Swedish, hot stone, cupping massage and more.",
+    "description": "Back pain, a stiff neck, or everyday tension? Medical and Swedish massage tailored to your needs, at a pace and pressure that feel right for you.",
+    "location": "Two Jerusalem clinics: Katamon and Rehavia",
+    "ctaWhatsApp": "Book via WhatsApp",
     "cta1": "Book a Session",
     "cta2": "View Treatments",
     "phone": "050-8838374"
@@ -168,8 +170,8 @@
   },
   "review": {
     "title": "Leave a Review",
-    "subtitle": "Your review is completely anonymous and helps me improve",
-    "googlePrompt": "So glad to hear it! If you don't mind, I'd love a short review on Google too - it really helps",
+    "subtitle": "Your feedback helps me improve. You may leave feedback without giving your name.",
+    "googlePrompt": "You are also welcome to share your experience in a Google review, if you wish.",
     "googleButton": "Write a Google Review",
     "placeholder": "Share your experience (optional)...",
     "submit": "Submit Review",
@@ -178,7 +180,7 @@
     "error": "An error occurred, please try again",
     "starLabel": "Choose a rating",
     "namePlaceholder": "Your name (optional)",
-    "anonymous": "Reviews are submitted completely anonymously"
+    "anonymous": "Giving your name is optional."
   },
   "booking": {
     "title": "Book an Appointment",
@@ -190,6 +192,10 @@
     "submit": "Send Request",
     "submitting": "Sending...",
     "noSlots": "No available slots at the moment",
+    "slotsError": "We couldn’t load the available times right now. Please try again or contact me on WhatsApp.",
+    "retrySlots": "Try again",
+    "submitError": "We couldn’t confirm that your request was received. Please check with me on WhatsApp before sending it again.",
+    "slotUnavailable": "Sorry, this time is no longer available. Choose another time or contact me on WhatsApp.",
     "loading": "Loading...",
     "contactWhatsApp": "Contact via WhatsApp",
     "selectSlot": "Choose a time",

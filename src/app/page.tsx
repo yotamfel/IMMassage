@@ -20,15 +20,15 @@ export default function Home() {
     <main>
       <Header />
       <Hero />
+      <Testimonials />
       <About />
       <TrustBar />
       <Services />
       <WhyUs />
-      <Articles />
-      <Testimonials />
       <Pricing />
-      <FAQSection />
       <Booking />
+      <Articles />
+      <FAQSection />
       <Contact />
       <ReviewForm />
       <Footer />
