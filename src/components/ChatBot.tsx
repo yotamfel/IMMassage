@@ -48,23 +48,12 @@ export default function ChatBot() {
   const [form, setForm] = useState<FormData>({ name: '', phone: '', painArea: '' });
   const [pendingBooking, setPendingBooking] = useState<PendingBooking | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const launcherRef = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => {
-    try {
-      if (sessionStorage.getItem('chatbot-auto-opened')) return;
-    } catch {
-      // sessionStorage unavailable - fall through and open once anyway
-    }
-    const timer = setTimeout(() => {
-      setIsOpen(true);
-      try {
-        sessionStorage.setItem('chatbot-auto-opened', '1');
-      } catch {
-        // ignore
-      }
-    }, 1200);
-    return () => clearTimeout(timer);
-  }, []);
+  function closeChat() {
+    setIsOpen(false);
+    launcherRef.current?.focus();
+  }
 
   useEffect(() => {
     if (isOpen && messages.length === 0) {
@@ -198,9 +187,21 @@ export default function ChatBot() {
   return (
     <>
       <button
+        ref={launcherRef}
+        type="button"
         onClick={() => setIsOpen(o => !o)}
-        className="fixed bottom-6 start-6 z-50 flex items-center justify-center w-14 h-14 bg-primary text-white rounded-full shadow-lg hover:bg-primary-dark transition-colors"
-        aria-label="צ׳אט"
+        className="fixed bottom-6 start-6 z-50 flex items-center justify-center w-14 h-14 bg-primary text-white rounded-full shadow-lg hover:bg-primary-dark transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-dark"
+        style={{
+          insetInlineStart: 'max(1.5rem, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px))',
+          bottom: 'max(1.5rem, env(safe-area-inset-bottom, 0px))',
+        }}
+        aria-label={isOpen ? 'סגירת הצ׳אט' : 'פתיחת הצ׳אט'}
+        title={isOpen ? 'סגירת הצ׳אט' : 'פתיחת הצ׳אט'}
+        aria-expanded={isOpen}
+        aria-controls={isOpen ? 'site-chat-panel' : undefined}
+        onKeyDown={e => {
+          if (isOpen && e.key === 'Escape') closeChat();
+        }}
       >
         {isOpen ? (
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -214,9 +215,34 @@ export default function ChatBot() {
       </button>
 
       {isOpen && (
-        <div className="fixed bottom-24 start-6 z-50 w-[90vw] max-w-sm h-[70vh] max-h-[560px] bg-cream rounded-2xl shadow-2xl border border-primary/15 flex flex-col overflow-hidden">
-          <div className="bg-primary text-white px-4 py-3 flex items-center justify-between shrink-0">
+        <div
+          id="site-chat-panel"
+          role="region"
+          aria-label="שחרור במגע - עוזר דיגיטלי"
+          className="fixed bottom-24 start-6 z-50 w-[calc(100vw-3rem)] max-w-sm h-[65vh] max-h-[560px] bg-cream rounded-2xl shadow-2xl border border-primary/15 flex flex-col overflow-hidden"
+          style={{
+            insetInlineStart: 'max(1.5rem, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px))',
+            bottom: 'calc(4.5rem + max(1.5rem, env(safe-area-inset-bottom, 0px)))',
+            maxWidth: 'min(24rem, calc(100vw - max(1.5rem, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) - max(1.5rem, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px))))',
+            height: 'min(65dvh, 560px, calc(100dvh - 4.5rem - max(1.5rem, env(safe-area-inset-bottom, 0px)) - max(1rem, env(safe-area-inset-top, 0px))))',
+          }}
+          onKeyDown={e => {
+            if (e.key === 'Escape') closeChat();
+          }}
+        >
+          <div className="bg-primary text-white px-3 py-2 flex items-center justify-between gap-2 shrink-0">
             <span className="font-bold">שחרור במגע - עוזר דיגיטלי</span>
+            <button
+              type="button"
+              onClick={closeChat}
+              className="w-11 h-11 shrink-0 rounded-lg bg-white/15 hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white flex items-center justify-center"
+              aria-label="סגירת הצ׳אט"
+              title="סגירת הצ׳אט"
+            >
+              <svg aria-hidden="true" className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
           </div>
 
           <div ref={scrollRef} className="flex-1 overflow-y-auto px-3 py-4 flex flex-col gap-2">
@@ -242,7 +268,7 @@ export default function ChatBot() {
             )}
           </div>
 
-          <div className="border-t border-primary/10 bg-cream shrink-0">
+          <div className="border-t border-primary/10 bg-cream shrink-0 max-h-[50%] overflow-y-auto">
             {showTreeOptions && (
               <div className="px-3 py-3 flex flex-wrap gap-2">
                 {currentNode!.options.map(opt => (
