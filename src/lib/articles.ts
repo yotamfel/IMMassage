@@ -1,3 +1,5 @@
+import { newArticles } from './newArticles';
+
 export type ArticleBlock =
   | { type: 'p'; text: string }
   | { type: 'h2'; text: string }
@@ -17,6 +19,7 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  ...newArticles,
   {
     slug: 'jerusalem-massage',
     he: {
