@@ -2,6 +2,111 @@ import type { Article } from './articles';
 
 export const newArticles: Article[] = [
   {
+    "slug": "lower-back-massage-jerusalem",
+    "he": {
+      "title": "עיסוי לכאבי גב תחתון בירושלים: איך להתאים את הטיפול לגוף שלך",
+      "excerpt": "הגב התחתון מרגיש עמוס אחרי נהיגה, עבודה או הליכה? הכירו כמה הרגלים יומיומיים ואיך עיסוי ממוקד יכול להשתלב בשגרת הטיפול.",
+      "metaDescription": "עיסוי לכאבי גב תחתון לגברים בירושלים בשחרור במגע: טיפול מותאם אישית, תנועה בשגרת היום, התאמת הלחץ ומתי כדאי לפנות לבדיקה.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "מגיעים הביתה אחרי שעות של נהיגה, עבודה פיזית או ישיבה, וכשקמים מהכיסא הגב התחתון מזכיר לכם את היום שעברתם? תחושת עומס ונוקשות בגב היא סיבה שכיחה לפנות לעיסוי. לא תמיד יש סיבה אחת ברורה לכאב, ולכן כדאי להקשיב לגוף ולבחור טיפול שמתאים לתחושה שלכם ולא רק לשם הבעיה."
+        },
+        {
+          "type": "h2",
+          "text": "מה יכול לעזור לגב התחתון במהלך היום?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "שברו ישיבה או עמידה ממושכת במעבר לתנוחה אחרת או בהליכה קצרה ונוחה.",
+            "שמרו על תנועה יומיומית המתאימה ליכולת שלכם, במקום להישאר במיטה שעות ממושכות בגלל הכאב.",
+            "התאימו את הקצב בעבודה ובהרמת חפצים. אם תנועה מסוימת מעוררת כאב חריף או מחמירה את המצב, עצרו וקבלו הדרכה מתאימה."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "איך עיסוי לגב תחתון עשוי להשתלב בטיפול?"
+        },
+        {
+          "type": "p",
+          "text": "עיסוי יכול להיות הזדמנות לתת לגוף רגע של רוגע ולעבוד במגע מותאם על אזורים שבהם מורגש עומס, לרבות שרירי הגב, האגן והירכיים במידת הצורך. מחקרים שנסקרו על ידי NCCIH מצביעים על אפשרות להקלה בכאבי גב תחתון אצל חלק מהאנשים. ההמלצות של NICE משלבות טיפולי מגע כגון עיסוי עם פעילות גופנית מתאימה. אני מאמין שהמגע הוא חלק משגרה רחבה של הקשבה לגוף, ולא תחליף לאבחון או לטיפול במקור רפואי של הכאב."
+        },
+        {
+          "type": "h2",
+          "text": "מה קורה בטיפול בשחרור במגע?"
+        },
+        {
+          "type": "p",
+          "text": "לפני תחילת הטיפול נשוחח על מתי מורגש הכאב, מה אתם עושים במהלך היום ומה עוצמת המגע הנוחה לכם. לעיתים נבחר בעיסוי רפואי ממוקד ולעיתים נשלב מגע שוודי מרגיע. במהלך הטיפול אפשר לבקש לשנות תנוחה, להפחית לחץ או להתמקד באזור אחר. לא צריך לסבול כדי לקבל טיפול מקצועי."
+        },
+        {
+          "type": "h2",
+          "text": "מתי כדאי להיבדק לפני עיסוי?"
+        },
+        {
+          "type": "p",
+          "text": "כאב חדש וחזק, כאב לאחר חבלה משמעותית או כאב שמחמיר ומלווה בחום, בחולשה או בנימול מצריך בירור רפואי בהתאם לדחיפות. אובדן תחושה במפשעה או סביב פי הטבעת, שינוי פתאומי בשליטה בשתן או ביציאות, או חולשה או נימול בשתי הרגליים מחייבים פנייה מידית לטיפול רפואי דחוף. אין לנסות לטפל בתסמינים אלה בעיסוי."
+        },
+        {
+          "type": "p",
+          "text": "אני ישראל מתוסוב, מטפל מוסמך בעיסוי לגברים בירושלים ובוגר מכללת רידמן. בקליניקות בקטמון וברחביה נוכל להתאים את הטיפול לשגרת היום ולתחושה שלכם. אם הגב התחתון מרגיש עמוס ואתם רוצים להקדיש לעצמכם זמן לטיפול מקצועי ואישי, אתם מוזמנים לקבוע תור בשחרור במגע."
+        }
+      ]
+    },
+    "en": {
+      "title": "Lower Back Massage in Jerusalem: Finding the Right Treatment for You",
+      "excerpt": "Does your lower back feel tense after driving, work or walking? Explore everyday habits and how focused massage may complement your care.",
+      "metaDescription": "Lower back massage for men in Jerusalem at Shichrur Bemaga: personalized treatment, everyday movement, appropriate pressure and when to seek medical advice.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You come home after hours of driving, physical work or sitting, and as you stand up your lower back reminds you of the day you have had. Tightness and discomfort in the lower back are common reasons to seek massage. The source of pain is not always obvious, which is why it makes sense to listen to your body and choose treatment based on your needs, not just a label."
+        },
+        {
+          "type": "h2",
+          "text": "What can help your lower back during the day?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Break up long periods of sitting or standing by shifting positions or taking a comfortable short walk.",
+            "Keep moving in ways that suit your ability, rather than spending extended periods in bed because of the pain.",
+            "Adjust your pace at work and when lifting objects. If a movement brings on sharp pain or worsens symptoms, stop and seek appropriate guidance."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "How might massage fit into lower back care?"
+        },
+        {
+          "type": "p",
+          "text": "Massage can be a chance to relax and use tailored touch around areas of tension, including the back, pelvis and hips when appropriate. Research reviewed by NCCIH suggests that massage may ease lower back pain for some people. NICE recommendations place manual therapies such as massage alongside suitable exercise. I believe touch can be part of a broader approach to caring for your body, rather than a substitute for diagnosing or treating an underlying medical condition."
+        },
+        {
+          "type": "h2",
+          "text": "What happens during a session at Shichrur Bemaga?"
+        },
+        {
+          "type": "p",
+          "text": "Before we start, we talk about when you notice discomfort, what your daily routine involves and how much pressure feels comfortable. We may choose a focused medical massage or combine it with relaxing Swedish techniques. Throughout the session, you can ask to change position, reduce pressure or focus on a different area. Professional treatment does not need to hurt."
+        },
+        {
+          "type": "h2",
+          "text": "When should you seek medical assessment before massage?"
+        },
+        {
+          "type": "p",
+          "text": "New severe pain, pain after significant injury, or worsening pain accompanied by fever, weakness or tingling warrants medical assessment based on urgency. Loss of sensation around the groin or anus, a sudden change in bladder or bowel control, or weakness or numbness in both legs requires immediate emergency medical attention. Do not try to address these symptoms with massage."
+        },
+        {
+          "type": "p",
+          "text": "I am Israel Matusov, a qualified massage therapist for men in Jerusalem and a graduate of Reidman College. At my clinics in Katamon and Rehavia, we can tailor the session to your daily routine and how you feel. If your lower back feels tense and you want to set aside time for personal, professional care, you are welcome to book at Shichrur Bemaga."
+        }
+      ]
+    }
+  },
+  {
     slug: 'desk-work-neck-shoulder-pain-jerusalem',
     he: {
       title: 'צוואר וכתפיים תפוסים אחרי עבודה מול המחשב? מה אפשר לעשות',

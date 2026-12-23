@@ -314,6 +314,9 @@ export function getServicePage(slug: string): ServicePage | undefined {
 export const articleToServiceSlug: Record<string, string> = {
   swedish: 'swedish-massage-jerusalem',
   medical: 'medical-massage-jerusalem',
+  'lower-back-massage-jerusalem': 'medical-massage-jerusalem',
+  'desk-work-neck-shoulder-pain-jerusalem': 'medical-massage-jerusalem',
+  'massage-after-workout-jerusalem': 'medical-massage-jerusalem',
   'hot-stones': 'hot-stone-massage-jerusalem',
   cupping: 'cupping-jerusalem',
 };
