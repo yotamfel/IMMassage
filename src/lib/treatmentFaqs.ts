@@ -187,7 +187,7 @@ export const treatmentFaqs: Record<string, { he: FaqItem[]; en: FaqItem[] }> = {
       },
       {
         "q": "האם נשארים סימנים על העור?",
-        "a": "ייתכנו סימנים עגולים זמניים, ועוצמתם ומשך הזמן עד להיעלמותם משתנים מאדם לאדם. אם מופיעים שלפוחיות, כאב חריג או סימני זיהום, פנו לבדיקה."
+        "a": "סימנים עגולים זמניים הם תגובה שכיחה לכוסות הרוח. הם בדרך כלל דוהים בהדרגה, ועוצמתם ומשך הזמן משתנים מאדם לאדם."
       },
       {
         "q": "מה ההבדל בין כוסות רוח לבין עיסוי ידני?",
@@ -203,7 +203,7 @@ export const treatmentFaqs: Record<string, { he: FaqItem[]; en: FaqItem[] }> = {
       },
       {
         "q": "מה כדאי לעשות עם הסימנים אחרי הטיפול?",
-        "a": "תנו לעור זמן להתאושש. הימנעו מגירוד או שפשוף חזק של המקום; אם מתפתחת תגובה חריגה או שהסימן אינו משתפר, פנו לבדיקה."
+        "a": "תנו לעור זמן להתאושש בעדינות. תיתכן רגישות קלה באזור, ולכן כדאי להימנע משפשוף חזק. אם משהו מטריד אתכם או אינו מרגיש כמצופה, אפשר לפנות אליי ולקבל ייעוץ רפואי לפי הצורך."
       },
       {
         "q": "כמה זמן נמשך הטיפול?",
@@ -217,7 +217,7 @@ export const treatmentFaqs: Record<string, { he: FaqItem[]; en: FaqItem[] }> = {
       },
       {
         "q": "Does cupping leave marks?",
-        "a": "Temporary circular marks may occur. Their intensity and how long they take to fade vary. Blistering, unusual pain or signs of infection should be medically assessed."
+        "a": "Temporary circular marks are a common response to cupping. They usually fade gradually, and their intensity and duration vary from person to person."
       },
       {
         "q": "How is cupping different from hands-on massage?",
@@ -233,7 +233,7 @@ export const treatmentFaqs: Record<string, { he: FaqItem[]; en: FaqItem[] }> = {
       },
       {
         "q": "How should I care for marks afterwards?",
-        "a": "Give the skin time to recover. Avoid scratching or rubbing the areas vigorously; seek medical assessment for unusual reactions or marks that are not improving."
+        "a": "Give the skin time to recover gently. The area may feel slightly sensitive, so avoid vigorous rubbing. If anything concerns you or feels unexpected, get in touch with me and seek medical advice if needed."
       },
       {
         "q": "How long is the session?",
