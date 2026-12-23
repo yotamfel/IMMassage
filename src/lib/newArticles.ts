@@ -43,7 +43,7 @@ export const newArticles: Article[] = [
       blocks: [
         { type: 'p', text: 'אימון טוב הוא חלק מהשגרה שלכם, אבל לפעמים יום או יומיים אחריו הגוף מרגיש נוקשה. אחרי פעילות עצימה או תרגיל חדש עשויה להופיע רגישות מאוחרת בשרירים (DOMS). היא שונה מכאב חד שמופיע בזמן תנועה בעקבות פציעה, ולא כל כאב אחרי אימון הוא כאב שרירים רגיל.' },
         { type: 'h2', text: 'האם עיסוי יכול לסייע אחרי אימון?' },
-        { type: 'p', text: 'סקירה שפורסמה ב-2020 ב-BMJ Open Sport & Exercise Medicine, שכללה 29 מחקרים, מצאה שעיסוי ספורט עשוי לסייע במידה קטנה בכאבי שרירים מאוחרים ובגמישות, אך לא נמצא שיפור ישיר בכוח, בספרינט או בסיבולת. לכן אני רואה בעיסוי דרך אפשרית להקל על תחושת עומס ולהקדיש זמן להתאוששות, ולא הבטחה לביצועים טובים יותר או לריפוי פציעה.' },
+        { type: 'p', text: 'עיסוי אחרי אימון יכול להשתלב כחלק משגרת ההתאוששות שלכם. סקירת מחקרים שפורסמה ב-BMJ Open Sport & Exercise Medicine מצאה שעיסוי ספורט עשוי לסייע בהקלה על כאבי שרירים מאוחרים ובשיפור מסוים בגמישות. בשחרור במגע אני מתאים את העיסוי לאימון שעברתם ולאזורים שבהם מורגש עומס, כדי לאפשר לכם רגע של רגיעה וטיפול ממוקד בגוף. בין אם אתם מתאמנים בקביעות ובין אם חזרתם לפעילות אחרי הפסקה, אתם מוזמנים לבחור עיסוי המותאם לכם.' },
         { type: 'h2', text: 'איך להתאים את הטיפול לשגרת האימונים?' },
         { type: 'ul', items: ['ספרו מתי התאמנתם, איזה אימון ביצעתם ובאילו אזורים אתם מרגישים עומס.', 'בחרו עוצמת מגע נוחה. טיפול חזק יותר אינו בהכרח טוב יותר, במיוחד כשהשרירים רגישים.', 'המשיכו לדאוג לשינה, לתזונה, לשתייה ולזמן התאוששות. חזרו בהדרגה לאימון בהתאם לתחושה.'] },
         { type: 'h2', text: 'מתי לא כדאי לעסות?' },
@@ -58,7 +58,7 @@ export const newArticles: Article[] = [
       blocks: [
         { type: 'p', text: 'Training is part of your routine, but a day or two later your muscles may feel stiff. Strenuous activity or a new exercise can cause delayed-onset muscle soreness (DOMS). This differs from sharp pain that starts during movement because of an injury, and not every pain after exercise is ordinary muscle soreness.' },
         { type: 'h2', text: 'Can massage help after training?' },
-        { type: 'p', text: 'A 2020 review in BMJ Open Sport & Exercise Medicine covering 29 studies found that sports massage may have a small benefit for delayed muscle soreness and flexibility, while offering no demonstrated direct improvement in strength, sprinting or endurance. I therefore view massage as one possible way to ease the feeling of tension and take time for recovery, not a promise of better performance or injury healing.' },
+        { type: 'p', text: 'Massage after a workout can be a welcome part of your recovery routine. A review published in BMJ Open Sport & Exercise Medicine found that sports massage may help ease delayed-onset muscle soreness and offer a modest improvement in flexibility. At Shichrur Bemaga I tailor the massage to your workout and the areas that feel tense, giving you time to relax and focused attention for your body. Whether you train regularly or are returning to exercise after a break, you are welcome to choose a massage that suits your needs.' },
         { type: 'h2', text: 'Matching massage to your training routine' },
         { type: 'ul', items: ['Tell your therapist when and how you trained and which areas feel tense.', 'Choose comfortable pressure. Stronger massage is not necessarily better, especially when muscles are sensitive.', 'Prioritize sleep, nutrition, hydration and recovery time. Return to training gradually according to how you feel.'] },
         { type: 'h2', text: 'When should you avoid massage?' },
